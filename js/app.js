@@ -410,7 +410,7 @@ function stat(value, label, extra = '') {
 function route() {
   const h = location.hash.replace(/^#/, '') || 'overview';
   const [view, arg] = h.split('/');
-  return { view: ['overview', 'goals', 'routines', 'area', 'review', 'sync'].includes(view) ? view : 'overview', arg };
+  return { view: ['overview', 'goals', 'routines', 'area', 'review', 'sync', 'logs'].includes(view) ? view : 'overview', arg };
 }
 
 function render() {
